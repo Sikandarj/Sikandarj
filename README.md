@@ -42,6 +42,16 @@ I'm a Senior Odoo Developer focused on **technical development and server implem
 | Performance | Profiling and fixing slow reports and heavy queries |
 | Migration | Planned upgrades between Odoo versions with data validation and testing |
 
+## 🏅 Certifications
+
+<p align="center">
+  <a href="https://www.odoo.com/slides/odoo-certification-sample-test-50">
+    <img src="assets/odoo-functional-certification-sample.png" alt="Odoo Functional Certification - Sample" width="600" />
+  </a>
+</p>
+
+**Odoo Functional Certification (Sample test)**, issued by Odoo Middle East DWC-LLC, 28 December 2026.
+
 ## 🌐 Connect With Me
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sikandarzaman966@gmail.com)
@@ -51,4 +61,4 @@ I'm a Senior Odoo Developer focused on **technical development and server implem
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sikandarj&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
 </p>
 
-<p align="center">⭐ Email me at <b>sikandarzaman966@gmail.com</b> ⭐</p>
+<p align="center">⭐ DM me or email me at <b>sikandarzaman966@gmail.com</b> ⭐</p>
