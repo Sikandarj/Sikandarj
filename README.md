@@ -1,8 +1,6 @@
 <h1 align="center">Hi, I'm Sikandar Zaman 👋</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=714B67&center=true&vCenter=true&width=720&lines=Senior+Odoo+Developer;Python+%7C+OWL+%7C+PostgreSQL;Server+Deployment+%26+Migration;Odoo+17+to+20" alt="Typing intro" />
-</p>
+<p align="center"><b>Senior Odoo Developer | Python, OWL, PostgreSQL | Server Deployment &amp; Migration (Odoo 17 to 20)</b></p>
 
 ---
 
@@ -46,7 +44,7 @@ I'm a Senior Odoo Developer focused on **technical development and server implem
 
 <p align="center">
   <a href="https://www.odoo.com/slides/odoo-certification-sample-test-50">
-    <img src="assets/odoo-functional-certification-sample.png" alt="Odoo Functional Certification - Sample" width="600" />
+    <img src="odoo-functional-certification-sample.png" alt="Odoo Functional Certification - Sample" width="600" />
   </a>
 </p>
 
@@ -56,9 +54,5 @@ I'm a Senior Odoo Developer focused on **technical development and server implem
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sikandarzaman966@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sikandarj&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-</p>
 
 <p align="center">⭐ DM me or email me at <b>sikandarzaman966@gmail.com</b> ⭐</p>
